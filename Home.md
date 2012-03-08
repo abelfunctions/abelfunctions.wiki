@@ -34,8 +34,21 @@ series of the plane algebraic curve $f: y^2 = x^2(x+1)$.
 
     >>> import sympy
     >>> from sympy.abc import x,y
-    >>> from abelfunctions import *
+    >>> from abelfunctions import puiseux
     >>> f = y**2 - x**2*(x+1)
-    >>> puiseux(f,x,y,0,3)
-    (OUTPUT)
+    >>> p = puiseux(f,x,y,0,3)
+    >>> sympy.pretty_print(p[0])
+    ⎛      3    2    ⎞
+    ⎜     T    T     ⎟
+    ⎜T, - ── + ── + T⎟
+    ⎝     8    2     ⎠
+
+    >>> sympy.pretty_print(p[1])
+    ⎛       3    2    ⎞
+    ⎜      T    T     ⎟
+    ⎜-T, - ── - ── + T⎟
+    ⎝      8    2     ⎠
+
+
+
     
