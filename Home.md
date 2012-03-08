@@ -20,10 +20,62 @@ include):
 
 You're welcome to contribute to this research! Please contact Chris via GitHub or Email. (cswiercz (at) gmail (got) com)
 
+Prerequisites
+-------------
+
+abelfunctions runs well with either the Enthought Python Distribution 
+(http://enthought.com/products/epd.php) or Sage (http://www.sagemath.org).
+Specifically, `abelfunctions` requires the following Python packages
+
+  * numpy
+  * scipy
+  * sympy
+  * networkx
+
+Additionally, you need PARI/GP installed. You can easily obtain it by
+following these instructions:
+
+  1) Download the package:
+
+    $ curl -O http://pari.math.u-bordeaux.fr/pub/pari/unix/pari.tgz
+
+  2) Unpack:
+
+    $ tar -xzf pari.tgz
+
+  3) Configure and build:
+
+    $ cd pari
+    $ ./Configure
+    $ make build
+
+  4) Install: (may require root permissions)
+
+    # make install
+	      
+
 Installation
 ------------
 
-TODO
+You first need to obtain the code. There are two ways to do this:
+    
+  1) Download and extract a zipfile. First, go to the `abelfunctions` 
+     homepage https://github.com/cswiercz/abelfunctions. Then, click on
+     the button labeled "ZIP" near the top of the page.
+
+  2) If you have git (http://git-scm.com/) installed, run
+
+    $ git clone git://github.com/cswiercz/abelfunctions.git
+
+*Basic installation*. Enter the main directory `abelfunctions` and run the 
+following:
+
+  # python setup.py install
+
+Sage installation: 
+
+  $ make spkg
+  $ sage -i abelfunctions.spkg
 
 
 Example Computations
