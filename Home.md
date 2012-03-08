@@ -25,7 +25,7 @@ Prerequisites
 
 abelfunctions runs well with either the Enthought Python Distribution 
 (http://enthought.com/products/epd.php) or Sage (http://www.sagemath.org).
-Specifically, `abelfunctions` requires the following Python packages
+Specifically, abelfunctions requires the following Python packages
 
   * numpy
   * scipy
@@ -57,9 +57,9 @@ following these instructions:
 Installation
 ------------
 
-You first need to obtain the code. There are two ways to do this:
+**Download the Code**. There are two ways to do this:
     
-  1) Download and extract a zipfile. First, go to the `abelfunctions` 
+  1) Download and extract a zipfile. First, go to the abelfunctions 
      homepage https://github.com/cswiercz/abelfunctions. Then, click on
      the button labeled "ZIP" near the top of the page.
 
@@ -67,15 +67,14 @@ You first need to obtain the code. There are two ways to do this:
 
     $ git clone git://github.com/cswiercz/abelfunctions.git
 
-*Basic installation*. Enter the main directory `abelfunctions` and run the 
-following:
+**Basic Installation**. Enter the main directory, abelfunctions, and run:
 
-  # python setup.py install
+    # python setup.py install
 
-Sage installation: 
+**Sage Installation**. Enter the main directory, abelfunctions, and run:
 
-  $ make spkg
-  $ sage -i abelfunctions.spkg
+    $ make spkg
+    $ sage -i abelfunctions.spkg
 
 
 Example Computations
