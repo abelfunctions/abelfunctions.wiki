@@ -9,7 +9,7 @@ under the guidance of Bernard Deconinck in the Applied Mathematics Department
 at the University of Washington. abelfunctions features include (or will 
 include):
 
-* Pusieux series expansions of plane algebraic curves
+* [Pusieux series](Puiseux-Series) expansions of plane algebraic curves
 * integral basis
 * monodromy
 * homology
