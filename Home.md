@@ -10,7 +10,7 @@ at the University of Washington. abelfunctions features include (or will
 include):
 
 * [Pusieux series](Puiseux-Series) expansions of plane algebraic curves
-* integral basis
+* [integral basis](Integral-Basis) of algebraic function fields
 * monodromy
 * homology
 * cohomology
