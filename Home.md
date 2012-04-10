@@ -9,15 +9,15 @@ under the guidance of Bernard Deconinck in the Applied Mathematics Department
 at the University of Washington. abelfunctions features include (or will 
 include):
 
-* [Pusieux series](Puiseux-Series) expansions of plane algebraic curves
-* [integral basis](Integral-basis) of algebraic function fields
+* [Pusieux series][Puiseux-Series] expansions of plane algebraic curves
+* [integral basis][Integral-Basis] of algebraic function fields
 * monodromy
 * homology
 * cohomology
 * computing on and with Riemann surfaces
 * Abel map
 * Riemann matrices  
-* [Riemann theta functions](Riemann-Theta-Functions)
+* [Riemann theta functions][Riemann-Theta-Functions]
 
 You're welcome to contribute to this research! Please contact Chris via GitHub or Email. (cswiercz (at) gmail (got) com)
 
