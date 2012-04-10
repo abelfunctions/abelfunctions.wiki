@@ -1,0 +1,1 @@
+An integral basis is a sequence \[b_0,\ldots,b_{n-1}\] of elements of \[L(x,y)\] such that \[\bar{L[x]} = L[x]b_0 + \cdots L[x]b_{n-1}\].
