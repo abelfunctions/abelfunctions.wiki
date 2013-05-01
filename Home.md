@@ -31,29 +31,7 @@ Specifically, abelfunctions requires the following Python packages
   * numpy
   * scipy
   * sympy
-  * networkx
-
-Additionally, you need PARI/GP installed. You can easily obtain it by
-following these instructions:
-
-  1) Download the package:
-
-    $ curl -O http://pari.math.u-bordeaux.fr/pub/pari/unix/pari.tgz
-
-  2) Unpack:
-
-    $ tar -xzf pari.tgz
-
-  3) Configure and build:
-
-    $ cd pari
-    $ ./Configure
-    $ make build
-
-  4) Install: (may require root permissions)
-
-    # make install
-	      
+  * networkx	      
 
 Installation
 ------------
@@ -106,10 +84,9 @@ Computing with Riemann theta functions:
 
     >>> from abelfunctions import RiemannTheta
     >>> import numpy
-    >>> theta = RiemannTheta()        # this is old behavior. Will be changed.
     >>> Omega = numpy.matrix([[1j,-0.5],[-0.5,1j]])
     >>> z = [0.1+0.2j, 0.3+0.4j]
-    >>> theta(z,Omega,prec=1e-16)     # default precision is 1e-8
+    >>> RiemannTheta(z,Omega)
     (1.02975400265-0.532395718212j)
 
     
