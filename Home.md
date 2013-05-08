@@ -1,63 +1,57 @@
 Welcome to the abelfunctions wiki!
 
 What is abelfunctions?
-----------------------
+======================
 
-abelfunctions is a Python package for computing with Abelian function. It is 
-primarily the Ph.D. research of Chris Swierczewski ([www](www.cswiercz.info)) 
-under the guidance of Bernard Deconinck in the Applied Mathematics Department 
-at the University of Washington. abelfunctions features include (or will 
-include):
+abelfunctions is a Python package for computing with Riemann Surfaces
+and Abelian functions. It is the Ph.D. research of Chris Swierczewski
+([www](www.cswiercz.info)) under the guidance of Bernard Deconinck
+([www](depts.washington.edu/bdecon)) in the Applied Mathematics
+Department at the University of Washington.
 
-* [Pusieux series](https://github.com/cswiercz/abelfunctions/wiki/Puiseux-Series) expansions of plane algebraic curves
-* [integral basis](https://github.com/cswiercz/abelfunctions/wiki/Integral-Basis) of algebraic function fields
-* monodromy
-* homology
-* cohomology
-* computing on and with Riemann surfaces
-* Abel map
+Here is a summary of the main features of abelfunctions. Follow the
+links to see examples of the given topic.
+
+* Algebraic Curves and Riemann Sufaces:
+
+    - [Pusieux Series][Puiseux-Series]: local series expansions of
+      places on a curve / Riemann Surface
+
+    - [Integral Basis][Integral-Basis]: basis for the integral closure
+      of the algebraic function field of the curve
+
+    - Holomorphic Differentials: a basis for the space of holomorphic
+      differentials defined on the curve
+
+    - Monodromy: the monodromy group of the branch point of the curve
+
+    - Homology: a basis for first homology of the curve; a collection
+      of linearly independent paths on the Riemann surface
+
+    - Period Matrix: the period matrix corresponding to the curve
+
+* Abel Map:
+
 * Riemann matrices  
-* [Riemann theta functions](https://github.com/cswiercz/abelfunctions/wiki/Riemann-Theta-Functions)
 
-You're welcome to contribute to this research! Please contact Chris via GitHub or Email. (cswiercz (at) gmail (got) com)
+* [Riemann Theta Functions][Riemann-Theta-Functions]: all Abelian
+  functions can be written as rational functions of the Riemann theta
+  function and its derivatives
 
-Prerequisites
--------------
-
-abelfunctions runs well with either the Enthought Python Distribution 
-(http://enthought.com/products/epd.php) or Sage (http://www.sagemath.org).
-Specifically, abelfunctions requires the following Python packages
-
-  * numpy
-  * scipy
-  * sympy
-  * networkx	      
-
-Installation
-------------
-
-**Download the Code**. There are two ways to do this:
-    
-  1) Download and extract a zipfile. First, go to the abelfunctions 
-     homepage https://github.com/cswiercz/abelfunctions. Then, click on
-     the button labeled "ZIP" near the top of the page.
-
-  2) If you have git (http://git-scm.com/) installed, run
-
-    $ git clone git://github.com/cswiercz/abelfunctions.git
-
-**Basic Installation**. Enter the main directory, abelfunctions, and run:
-
-    # python setup.py install
-
-**Sage Installation**. Enter the main directory, abelfunctions, and run:
-
-    $ make spkg
-    $ sage -i abelfunctions.spkg
+You're welcome to contribute to this research! Please contact Chris
+via GitHub or Email. (cswiercz (at) gmail (got) com)
 
 
-Example Computations
---------------------
+Prerequisites and Installation
+==============================
+
+Please see the
+[README](https://github.com/cswiercz/abelfunctions/blob/master/README.rst)
+for instructions on how to obtain and install this software.
+
+
+A Quick Introduction
+====================
 
 Here, we perform some example computations. First, let's compute the Puiseux
 series of the plane algebraic curve $f: y^2 = x^2(x+1)$.
