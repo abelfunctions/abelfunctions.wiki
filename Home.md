@@ -14,10 +14,10 @@ links to see examples of the given topic.
 
 * Algebraic Curves and Riemann Sufaces:
 
-    - [Pusieux Series](Puiseux-Series): local series expansions of
+    - [Pusieux Series](wiki/Puiseux-Series): local series expansions of
       places on a curve / Riemann Surface
 
-    - [Integral Basis](Integral-Basis): basis for the integral closure
+    - [Integral Basis](wiki/Integral-Basis): basis for the integral closure
       of the algebraic function field of the curve
 
     - Holomorphic Differentials: a basis for the space of holomorphic
