@@ -34,7 +34,7 @@ links to see examples of the given topic.
 
 * Riemann matrices  
 
-* [Riemann Theta Functions](Riemann-Theta-Functions): all Abelian
+* [Riemann Theta Functions](wiki/Riemann-Theta-Functions): all Abelian
   functions can be written as rational functions of the Riemann theta
   function and its derivatives
 
