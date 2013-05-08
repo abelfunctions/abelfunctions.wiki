@@ -14,10 +14,10 @@ links to see examples of the given topic.
 
 * Algebraic Curves and Riemann Sufaces:
 
-    - [Pusieux Series][Puiseux-Series]: local series expansions of
+    - [Pusieux Series](Puiseux-Series): local series expansions of
       places on a curve / Riemann Surface
 
-    - [Integral Basis][Integral-Basis]: basis for the integral closure
+    - [Integral Basis](Integral-Basis): basis for the integral closure
       of the algebraic function field of the curve
 
     - Holomorphic Differentials: a basis for the space of holomorphic
@@ -34,7 +34,7 @@ links to see examples of the given topic.
 
 * Riemann matrices  
 
-* [Riemann Theta Functions][Riemann-Theta-Functions]: all Abelian
+* [Riemann Theta Functions](Riemann-Theta-Functions): all Abelian
   functions can be written as rational functions of the Riemann theta
   function and its derivatives
 
@@ -60,7 +60,7 @@ series of the plane algebraic curve $f: y^2 = x^2(x+1)$.
     >>> from sympy.abc import x,y
     >>> from abelfunctions import puiseux
     >>> f = y**2 - x**2*(x+1)
-    >>> p = puiseux(f,x,y,0,3)
+    >>> p = puiseux(f,x,y,0,nterms=3)
     >>> sympy.pretty_print(p[0])
     ⎛      3    2    ⎞
     ⎜     T    T     ⎟
