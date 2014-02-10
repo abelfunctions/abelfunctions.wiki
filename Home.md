@@ -1,6 +1,6 @@
 Welcome to the abelfunctions wiki!
 
-NOTE: This wiki is very outdated. An current piece of documentation will be available by March 2014. Apologies for the inconvenience! -- Chris
+**NOTE**: *This wiki is very outdated. A current piece of documentation will be available by March 2014. Apologies for the inconvenience!* -- Chris
 
 What is abelfunctions?
 ======================
