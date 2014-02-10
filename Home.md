@@ -1,5 +1,7 @@
 Welcome to the abelfunctions wiki!
 
+NOTE: This wiki is very outdated. An current piece of documentation will be available by March 2014. Apologies for the inconvenience! -- Chris
+
 What is abelfunctions?
 ======================
 
@@ -57,10 +59,10 @@ Here, we perform some example computations. First, let's compute the Puiseux
 series of the plane algebraic curve $f: y^2 = x^2(x+1)$.
 
     >>> import sympy
-    >>> from sympy.abc import x,y
+    >>> from sympy.abc import x,y,T
     >>> from abelfunctions import puiseux
     >>> f = y**2 - x**2*(x+1)
-    >>> p = puiseux(f,x,y,0,nterms=3)
+    >>> p = puiseux(f,x,y,0,nterms=3,parametric=T)
     >>> sympy.pretty_print(p[0])
     ⎛      3    2    ⎞
     ⎜     T    T     ⎟
