@@ -1,3 +1,5 @@
+<img src="https://docs.google.com/drawings/d/1GHwSthZCUummghgEuzVuLNw7KGzbNHBytv1X4Hp4SYI/pub?w=952&amp;h=153">
+
 Abelfunctions is a library for computing with Abelian functions, Riemann surfaces, and algebraic curves. If you are new to Abelfunctions, begin with the [Getting Started](getting_started) guide. More tutorials, application areas, and complete software reference is presented in the documentation below.
 
 ## Contents
@@ -20,4 +22,3 @@ Abelfunctions is the Ph.D. thesis work of [Chris Swierczewski](http://www.cswier
 ## License
 
 Unless stated otherwise, all files in the Abelfunctions project, all images, and all documentation including this documentation are licensed using the new BSD license:
-
