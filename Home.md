@@ -4,10 +4,10 @@ Abelfunctions is a library for computing with Abelian functions, Riemann surface
 
 ## Contents
 
-* [Installation](install)
-* [Getting Started](getting_started)
-* [Tutorials](tutorials)
-* [Developer's Guide](develop)
+* [Installation](Installation)
+* [Getting Started](Getting Started)
+* [Tutorials](Tutorials)
+* [Developer's Guide](Developer's Guide)
 
 ## Authors
 
