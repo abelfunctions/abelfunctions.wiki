@@ -1,4 +1,4 @@
-# Key Pages
+# Contents
 
 * [Installation](Installation)
 * [Getting Started](Getting Started)
